@@ -1,4 +1,4 @@
 /*
-  Strict-Transport-Security: max-age=604800
+  Strict-Transport-Security: max-age=2592000
   X-Frame-Options: SAMEORIGIN
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
